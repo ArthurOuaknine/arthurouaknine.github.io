@@ -189,6 +189,25 @@
   }
 }
 
+/* Co-author links (publications, etc.)
+   Inherit the surrounding text color (no special link color); only a very
+   light highlight when the cursor overlays the name.
+   Selector is `a.author-link` (not just `.author-link`) so it out-weighs the
+   `.archive a { color: $accent-color }` rule on the publications page. */
+a.author-link {
+  color: inherit;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: $global-transition;
+
+  &:hover,
+  &:focus {
+    color: inherit;
+    background-color: rgba(0, 0, 0, 0.06);
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.06);
+  }
+}
+
 /* Publication Grid */
 .publications-grid {
   display: grid;
@@ -412,5 +431,50 @@
     color: $forest-green-dark;
     border-bottom: none;
     padding-bottom: 0;
+  }
+}
+
+/* Bio snippets (CV & Bio page) — copyable biography blocks */
+.bio-snippet {
+  background: #fff;
+  border: 1px solid $border-color;
+  border-radius: $border-radius-lg;
+  box-shadow: $box-shadow;
+  padding: 1.5em;
+  margin-bottom: 1.5em;
+}
+
+.bio-snippet__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  margin-bottom: 0.75em;
+
+  /* The shared .btn--inverse has green text on the green default .btn
+     background, so its label only appears on hover. Give the copy button a
+     white background + outline so "Copy" is always readable at rest. */
+  .btn--inverse {
+    background-color: #fff;
+    border: 1px solid $forest-green !important;
+    flex-shrink: 0;
+  }
+}
+
+.bio-snippet__lang {
+  margin: 0;
+  font-size: $type-size-5;
+  font-weight: 700;
+  color: $forest-green-dark;
+}
+
+.bio-snippet__text {
+  font-size: $type-size-6;
+  line-height: 1.7;
+  color: $text-color;
+  text-align: justify;
+
+  p:last-child {
+    margin-bottom: 0;
   }
 }

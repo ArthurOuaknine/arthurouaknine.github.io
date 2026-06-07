@@ -1,0 +1,112 @@
+# Co-author database
+# ------------------
+# One entry per co-author, keyed by an ascii kebab-case slug.
+#   name : how the name is displayed (accents allowed here)
+#   url  : personal/academic website. If set, the name becomes a subtle link
+#          (.author-link). Leave blank/omit to render the name as plain text.
+#   me   : true  -> the site owner; rendered bold, never linked.
+#
+# Use it anywhere with:
+#   {% include authors.html keys="hugo-baudchon,arthur-ouaknine,martin-weiss" %}
+#
+# To turn a plain-text name into a link later, just fill in its `url` below;
+# every publication that references the key updates automatically.
+
+arthur-ouaknine:
+  name: "Arthur Ouaknine"
+  url: "https://arthurouaknine.github.io/"
+  me: true
+
+# --- with known websites (already linked elsewhere on the site) ---
+hugo-baudchon:
+  name: "Hugo Baudchon"
+  url: "https://mila.quebec/fr/annuaire/hugo-baudchon"
+etienne-laliberte:
+  name: "Etienne Laliberté"
+  url: "https://bio.umontreal.ca/repertoire-departement/professeurs/professeur/in/in18974/sg/Etienne%20Laliberté/"
+david-rolnick:
+  name: "David Rolnick"
+  url: "https://davidrolnick.com/"
+yoshua-bengio:
+  name: "Yoshua Bengio"
+  url: "https://yoshuabengio.org/"
+patrick-perez:
+  name: "Patrick Pérez"
+  url: "https://ptrckprz.github.io/"
+florence-tupin:
+  name: "Florence Tupin"
+  url: "https://perso.telecom-paristech.fr/tupin/"
+alasdair-newson:
+  name: "Alasdair Newson"
+  url: "https://sites.google.com/site/alasdairnewson/"
+
+# --- website unknown for now: fill in `url:` to auto-link everywhere ---
+jannik-endres:
+  name: "Jannik Endres"
+  url: "https://scholar.google.com/citations?user=imQyM0QAAAAJ&hl=de"
+simon-olivier-duguay:
+  name: "Simon-Olivier Duguay"
+  url: "https://mila.quebec/fr/annuaire/simon-olivier-duguay"
+helene-muller-landau:
+  name: "Helene Muller-Landau"
+  url: "https://hmullerlandau.com/"
+gonzalo-rivas-torres:
+  name: "Gonzalo Rivas-Torres"
+  url: "https://www.usfq.edu.ec/en/profiles/gonzalo-rivas-torres"
+martin-weiss:
+  name: "Martin Weiss"
+  url: "https://martincsweiss.com/"
+melisande-teng:
+  name: "Mélisande Teng"
+  url: "https://melisandeteng.github.io/"
+thomas-r-walla:
+  name: "Thomas R. Walla"
+  url:
+antoine-caron-guay:
+  name: "Antoine Caron-Guay"
+  url: "https://mila.quebec/fr/annuaire/antoine-caron-guay"
+christopher-pal:
+  name: "Christopher Pal"
+  url: "https://mila.quebec/fr/annuaire/chris-pal"
+hugo-larochelle:
+  name: "Hugo Larochelle"
+  url: "https://mila.quebec/fr/annuaire/hugo-larochelle"
+eya-cherif:
+  name: "Eya Cherif"
+  url: "https://echerif18.github.io/"
+luke-a-brown:
+  name: "Luke A. Brown"
+  url:
+phuong-d-dao:
+  name: "Phuong D. Dao"
+  url:
+kyle-r-kovach:
+  name: "Kyle R. Kovach"
+  url:
+bing-lu:
+  name: "Bing Lu"
+  url:
+daniel-mederer:
+  name: "Daniel Mederer"
+  url:
+hannes-feilhauer:
+  name: "Hannes Feilhauer"
+  url:
+teja-kattenborn:
+  name: "Teja Kattenborn"
+  url: "https://uni-freiburg.de/enr-geosense/team/kattenborn/"
+nikolaos-ioannis-bountos:
+  name: "Nikolaos Ioannis Bountos"
+  url: "https://ngbountos.github.io/"
+ioannis-papoutsis:
+  name: "Ioannis Papoutsis"
+  url: "https://scholar.google.com/citations?user=46cBUO8AAAAJ&hl=el"
+venkatesh-ramesh:
+  name: "Venkatesh Ramesh"
+  url:
+julien-rebut:
+  name: "Julien Rebut"
+  url:
+waqas-malik:
+  name: "Waqas Malik"
+  url:

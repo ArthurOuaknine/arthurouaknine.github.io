@@ -1,0 +1,25 @@
+{%- comment -%}
+Render a comma-separated list of co-authors from the _data/coauthors.yml database.
+
+Usage:
+  {% include authors.html keys="hugo-baudchon,arthur-ouaknine,martin-weiss" %}
+
+Behaviour per key:
+  - me: true        -> bold, never linked (the site owner)
+  - url present      -> subtle hyperlink (.author-link)
+  - url empty/absent -> plain text
+  - key not found    -> the key is printed verbatim so the gap is visible
+{%- endcomment -%}
+{%- assign keys = include.keys | split: "," -%}
+{%- for raw in keys -%}
+{%- assign key = raw | strip -%}
+{%- assign a = site.data.coauthors[key] -%}
+{%- if a -%}
+{%- if a.me -%}<strong>{{ a.name }}</strong>
+{%- elsif a.url and a.url != "" -%}<a class="author-link" href="{{ a.url }}" target="_blank" rel="noopener">{{ a.name }}</a>
+{%- else -%}{{ a.name }}
+{%- endif -%}
+{%- else -%}{{ key }}
+{%- endif -%}
+{%- unless forloop.last -%}, {% endunless -%}
+{%- endfor -%}
