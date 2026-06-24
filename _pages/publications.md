@@ -21,7 +21,7 @@ author_profile: true
 
 **Estimating Individual Tree Height and Species from UAV Imagery**  
 {% include authors.html keys="jannik-endres,etienne-laliberte,david-rolnick,arthur-ouaknine" %}.  
-*ArXiv 2026*  
+*ECCV 2026*  
 <a href="https://rolnicklab.github.io/DINOvTree/" class="pub-link pub-link--page">Page</a>
 <a href="https://arxiv.org/abs/2603.23669" class="pub-link pub-link--paper">Paper</a>
 <a href="https://github.com/RolnickLab/DINOvTree" class="pub-link pub-link--code">Code</a>
