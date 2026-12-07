@@ -15,6 +15,10 @@ author_profile: true
 Marseille, France — July 2026  
 <a href="https://www.lis-lab.fr/im/" class="pub-link pub-link--page">Lab website</a>
 
+**Seminar — ARCHES Team (Inria & CNRS project-team)**  
+Paris, France — June 2026  
+<a href="https://team.inria.fr/arches/" class="pub-link pub-link--page">Lab website</a>
+
 **Seminar — MLIA Team, ISIR Research Lab (Sorbonne Université)**  
 Paris, France — June 2026  
 <a href="https://www.isir.upmc.fr/equipes/mlia/" class="pub-link pub-link--page">Lab website</a>

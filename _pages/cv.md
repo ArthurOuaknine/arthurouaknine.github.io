@@ -9,18 +9,12 @@ redirect_from:
 
 {% include base_path %}
 
-<p style="margin-bottom: 2em;">You can download my CV in two formats:</p>
+<p style="margin-bottom: 2em;">You can download my academic CV here:</p>
 
 <div style="display: flex; gap: 2em; flex-wrap: wrap;">
   <a href="{{ base_path }}/files/academic_cv_ouaknine.pdf" class="btn btn--primary" target="_blank">
     <i class="fas fa-file-pdf"></i> Academic CV (PDF)
   </a>
-  <a href="{{ base_path }}/files/cv_ouaknine.pdf" class="btn btn--primary" target="_blank">
-    <i class="fas fa-file-pdf"></i> Long CV (PDF)
-  </a>
-  <span class="btn btn--inverse" style="cursor: default; opacity: 0.6;">
-    <i class="fas fa-file-pdf"></i> Short CV — TBA
-  </span>
 </div>
 
 <div class="section-header" style="margin-top: 3em;">
@@ -37,8 +31,8 @@ redirect_from:
     </button>
   </div>
   <div id="bio-en" class="bio-snippet__text">
-    <p>Arthur Ouaknine is a postdoctoral research fellow at McGill University and Mila – Quebec AI Institute, where he works on multimodal and multitask deep learning for remote sensing and biodiversity monitoring. He holds the IVADO Postdoc Entrepreneur Fellowship, which supports his work in forest monitoring.</p>
-    <p>He received his PhD in computer science from Institut Polytechnique de Paris. He previously co-founded and served as CTO of Rubisco AI, a startup focused on monitoring forest restoration projects. He was also a core team member of Climate Change AI, where he co-organized the Climate Change AI workshops at ICLR 2024 and NeurIPS 2024.</p>
+    <p>Arthur Ouaknine is a postdoctoral research fellow at McGill University and Mila – Quebec AI Institute, where he works on multimodal representation learning for biodiversity monitoring. In January 2027, he will join CNRS and Inria in Paris, within the ARCHES team, as holder of a Choose France - CNRS AI Rising Talents chair 2026.</p>
+    <p>He received his PhD in computer science from Institut Polytechnique de Paris. He co-founded and served as CTO of Rubisco AI, a startup monitoring forest restoration projects, with the support of the IVADO Postdoc Entrepreneur Fellowship. He was also a core team member of Climate Change AI, where he co-organized its workshops at ICLR 2024 and NeurIPS 2024.</p>
   </div>
 </div>
 
@@ -50,8 +44,8 @@ redirect_from:
     </button>
   </div>
   <div id="bio-fr" class="bio-snippet__text">
-    <p>Arthur Ouaknine est chercheur postdoctorant à l'Université McGill et au Mila – Institut québécois d'intelligence artificielle, où il travaille sur l'apprentissage profond multimodal et multi-tâches pour la télédétection et le suivi de la biodiversité. Il est titulaire de la bourse postdoctorale Entrepreneur d'IVADO, qui soutient ses travaux en surveillance forestière.</p>
-    <p>Il a obtenu son doctorat en informatique de l'Institut Polytechnique de Paris. Il a précédemment cofondé et occupé le poste de directeur technique (CTO) de Rubisco AI, une startup spécialisée dans la surveillance de projets de restauration forestière. Il a également été membre de l'équipe de Climate Change AI, où il a co-organisé les ateliers Climate Change AI aux conférences internationales ICLR 2024 et NeurIPS 2024.</p>
+    <p>Arthur Ouaknine est chercheur postdoctorant à l'Université McGill et au Mila – Institut québécois d'intelligence artificielle, où il travaille sur l'apprentissage de représentations multimodales pour le suivi de la biodiversité. En janvier 2027, il rejoindra le CNRS et Inria à Paris, au sein de l'équipe ARCHES, en tant que titulaire d'une chaire Choose France - CNRS AI Rising Talents 2026.</p>
+    <p>Il a obtenu son doctorat en informatique de l'Institut Polytechnique de Paris. Il a cofondé Rubisco AI, une startup spécialisée dans la surveillance de projets de restauration forestière, dont il a été directeur technique (CTO), avec le soutien de la bourse postdoctorale Entrepreneur d'IVADO. Il a également été membre de l'équipe de Climate Change AI, où il a co-organisé ses ateliers à ICLR 2024 et NeurIPS 2024.</p>
   </div>
 </div>
 

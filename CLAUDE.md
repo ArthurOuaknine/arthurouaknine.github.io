@@ -14,6 +14,14 @@ The visual design has been customized away from the stock theme (nature-inspired
 palette, custom cards, custom publication-link buttons). See `MODERNIZATION_SUMMARY.md` for the
 history of that redesign.
 
+## Owner instructions (`.instructions/`)
+
+The hidden `.instructions/` folder holds the owner's own rules and the to-do list. Jekyll never
+publishes dot-folders, so it stays off the website. Read its index before modifying the site,
+then the file it points to for the task at hand:
+
+@.instructions/README.md
+
 ## Common workflow
 
 Most work is **adding content to existing structure** (a new publication, project, talk, news
@@ -42,6 +50,7 @@ gitignored; ignore the stray `*~` and `.html~` files already in the tree.
 
 | Path | Purpose |
 |------|---------|
+| `.instructions/` | Owner's instructions and to-do list (not published). See the section above. |
 | `_config.yml` | Site-wide config: title, author/social links, collections, plugins, defaults. Restart `jekyll serve` after editing — it is not hot-reloaded. |
 | `_pages/` | Top-level pages (about, publications, talks, teaching, cv, codeanddata, etc.). The homepage is `about.md` (`permalink: /`). |
 | `_data/navigation.yml` | The top navigation menu. Edit this to add/remove/reorder nav links. |

@@ -19,6 +19,11 @@ author_profile: true
   <h2>Conferences and Journals</h2>
 </div>
 
+**Towards Consistent Geospatial Representations: Aligning One Encoder to Many Foundation Models**  
+{% include authors.html keys="arthur-ouaknine,david-rolnick" %}.  
+*NeurIPS Workshop 2026*  
+<a href="https://arxiv.org/abs/2610.28313" class="pub-link pub-link--paper">Paper</a>  
+
 **Estimating Individual Tree Height and Species from UAV Imagery**  
 {% include authors.html keys="jannik-endres,etienne-laliberte,david-rolnick,arthur-ouaknine" %}.  
 *ECCV 2026*  
